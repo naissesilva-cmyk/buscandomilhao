@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recupera Cliente v1 — Organize sua reativação</title>
 <meta name="description" content="Transforme uma lista de clientes antigos em uma fila organizada de reativação, com prioridade, mensagens contextualizadas e follow-ups prontos para revisão.">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="noindex,nofollow">
 <style>
 :root{--bg:#0b1020;--panel:#121a2d;--text:#f7f8fb;--muted:#b9c1d1;--accent:#7c5cff;--accent2:#19c37d;--line:#26314a;--max:1080px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(180deg,#0b1020,#0e1424 55%,#0b1020);color:var(--text);line-height:1.55}
@@ -22,7 +22,7 @@ section{padding:64px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(
 <h1>Você já tem clientes. O problema é saber quem chamar primeiro.</h1>
 <p>Transforme uma lista de clientes antigos em uma fila organizada de reativação, com prioridade, mensagens contextualizadas e follow-ups prontos para revisão.</p>
 <div class="price">Recupera Cliente v1 <span>R$37</span></div>
-<a class="cta desktopcta" data-cta href="https://pay.kiwify.com.br/bFxoXzh">Quero organizar minha reativação</a>
+<a class="cta desktopcta" data-cta href="#checkout-pendente">Quero organizar minha reativação</a>
 <div class="micro">Pagamento único • sem assinatura • 7 dias de garantia</div>
 </div></section>
 
@@ -44,7 +44,7 @@ section{padding:64px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(
 
 <section><div class="wrap"><div class="offer"><div class="tag">OFERTA DE LANÇAMENTO</div><h2>Recupera Cliente v1</h2><div class="pricebig">R$37</div><p class="lead" style="margin:0 auto 22px">Pagamento único. Sem assinatura. Entrega após a confirmação do pagamento.</p><a class="cta" data-cta href="https://pay.kiwify.com.br/bFxoXzh">Quero o Recupera Cliente por R$37</a><p class="micro">7 dias de garantia, conforme as condições do checkout.</p></div></div></section>
 
-<section class="faq"><div class="wrap"><h2>Perguntas frequentes</h2>
+<section id="checkout-pendente"><div class="wrap"><div class="notice"><strong>Fluxo comercial em preparação.</strong> A página e o checkout já estão estruturados, mas a entrega protegida do pacote ainda não foi conectada. O produto não deve ser anunciado nem vendido até esse gate ser concluído.</div></div></section><section class="faq"><div class="wrap"><h2>Perguntas frequentes</h2>
 <details><summary>Preciso integrar meu WhatsApp?</summary><p>Não. A versão 1 funciona sem integração.</p></details>
 <details><summary>A Skill envia mensagens automaticamente?</summary><p>Não. Ela prepara a estratégia, as mensagens e os follow-ups. O envio permanece sob controle humano.</p></details>
 <details><summary>Posso usar com clientes reais?</summary><p>Sim, desde que você tenha autorização adequada para utilizar os dados e respeite as regras aplicáveis ao canal e à legislação.</p></details>
@@ -57,7 +57,7 @@ section{padding:64px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(
 <footer class="footer"><div class="wrap"><p><strong>Recupera Cliente v1</strong></p><p>Material digital para organização de reativação comercial. Não constitui promessa de resultado financeiro.</p><p>Use dados de clientes somente quando estiver autorizado a fazê-lo e respeite solicitações de não contato e as regras dos canais utilizados.</p></div></footer>
 <a class="cta sticky" data-cta href="https://pay.kiwify.com.br/bFxoXzh">Quero o Recupera Cliente — R$37</a>
 <script>
-document.querySelectorAll('[data-cta]').forEach((el)=>el.addEventListener('click',()=>{try{localStorage.setItem('recupera_cliente_cta_clicked',new Date().toISOString())}catch(_){}}));
+document.querySelectorAll('[data-cta]').forEach((el)=>el.addEventListener('click',(event)=>{event.preventDefault();document.querySelector('#checkout-pendente')?.scrollIntoView({behavior:'smooth'});}));
 </script>
 </body>
 </html>

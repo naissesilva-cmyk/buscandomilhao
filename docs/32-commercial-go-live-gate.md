@@ -16,7 +16,10 @@ Impedir que tráfego pago ou divulgação em escala comece antes de o produto es
 - [x] Oferta sem promessa de faturamento.
 - [x] Sem depoimentos falsos.
 - [x] Sem alegação de automação inexistente.
-- [ ] Entrega protegida configurada.
+- [ ] Entrega protegida configurada e produto vinculado à área.
+- [x] Estrutura da área de membros criada.
+- [x] Conteúdo operacional preparado como rascunho na área.
+- [ ] Conteúdo final publicado na área.
 - [ ] Compra real/teste validada.
 - [ ] Acesso de comprador validado.
 - [ ] Acesso de não comprador bloqueado.
@@ -30,8 +33,8 @@ Impedir que tráfego pago ou divulgação em escala comece antes de o produto es
 
 **NO-GO**
 
-O bloqueio atual é exclusivamente operacional: a entrega protegida ainda não foi configurada e validada.
+O bloqueio atual é operacional: a área de membros foi criada e o conteúdo foi preparado como rascunho, mas o produto ainda não está vinculado à área e a entrega/acesso de comprador ainda não foi validada.
 
 ## Próximo marco
 
-Configurar a área de entrega, publicar o conteúdo nela, testar compra/acesso e somente então mudar este documento para GO.
+Vincular o produto à área, publicar o pacote final, testar compra/acesso/revogação e somente então mudar este documento para GO.

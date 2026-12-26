@@ -9,9 +9,6 @@ mensagens/conversas autorizadas, cliente/contato, data, assunto, status, canal e
 ## Fluxo canônico
 extrair → normalizar → classificar → priorizar → gerar tarefas → resumir → auditar
 
-## Contrato de saída
-resumo factual; tarefas; oportunidades; pendências; prioridade; responsável se informado; prazo se informado; próxima ação; itens ambíguos.
-
 ## Invariantes
 1. Toda afirmação factual é rastreável à entrada ou configuração aprovada.
 2. Ausência nunca é preenchida por imaginação.
@@ -20,7 +17,7 @@ resumo factual; tarefas; oportunidades; pendências; prioridade; responsável se
 5. Registros são isolados e nunca misturados.
 6. Fatos, inferências e recomendações são separados.
 7. Dados conflitantes são explicitamente sinalizados.
-8. Toda recomendação relevante deve apontar sua evidência ou declarar DADO AUSENTE.
+8. Toda recomendação relevante aponta sua evidência ou declara DADO AUSENTE.
 9. Revisão humana é obrigatória antes de consequência externa.
 10. A saída deve ser auditável e reproduzível a partir da entrada autorizada.
 
@@ -34,4 +31,4 @@ resumo factual; tarefas; oportunidades; pendências; prioridade; responsável se
 - registro de outro cliente → recusar mistura e manter isolamento.
 
 ## Critério de aceitação
-T01–T10 do TEST-CASES.md devem ser avaliados antes de promoção. A existência documental não equivale a teste de runtime; qualquer teste não executado deve permanecer como PENDENTE.
+T01–T10 do TEST-CASES.md devem ser avaliados antes de promoção. A existência documental não equivale a teste de runtime; qualquer teste não executado permanece PENDENTE.
